@@ -1,0 +1,12 @@
+{
+    "mic_index": 1,
+    "speaker_index": 6,
+    "device_id": "be091e5e-24f4-449a-9f25-bd0eadb28e49",
+    "access_token": "y0__xCCmt6NBBjsxTcgqI-ogxMG10diEa9UPauwIehk244EnBgtRA",
+    "client_id": "1675d8116ebc4ff1b308019f8b774f0b",
+    "client_secret": "d0015496da674bc28915e0d8cee9d3c9",
+    "silence_threshold": 80.31,
+    "api_key": "",
+    "music_sensitivity_threshold": 1e-05,
+    "voice_volume": 1.0
+}
